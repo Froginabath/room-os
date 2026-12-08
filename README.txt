@@ -1,0 +1,3 @@
+Room OS 0.9.5 Legacy
+Upload index.html, the three .m3u playlists, room-os-test.mp3 and the music folder to the same GitHub Pages directory. Keep the music folder name. Existing files may be replaced.
+Demo melodies are original short test audio, not full playlists. Try Vibes and wait for the next track. Edit each .m3u to change music; no HTML changes needed. Playlist lists refresh every 60 seconds and are used on the next scene start; refresh the page to force it. Only upload music you have permission to share publicly. Private storage will be needed for personal copyrighted music. YouTube is optional and may still fail on iOS 10.3.3.
