@@ -1,0 +1,269 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="#111722"><title>Room OS · 0.9.3 Legacy Audio Update</title><style>*{-webkit-box-sizing:border-box;box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#191923;color:#f0ede6;font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;-webkit-text-size-adjust:100%}body[data-mode=gaming]{background:#241c37}body[data-mode=sleep]{background:#141d2c}main{position:relative;width:100%;max-width:1600px;margin:0 auto;height:100%;min-height:320px;padding:12px 18px 10px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}header,.section-label,.footer,.player-top{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;-webkit-flex-shrink:0;flex-shrink:0}header{height:25px;margin-bottom:8px}.brand{font-weight:bold;font-size:16px;letter-spacing:3px}.eyebrow{font-size:10px;color:#c0bdc8;letter-spacing:1.4px;font-weight:bold;text-transform:uppercase}.dot{display:inline-block;background:#e5b58a;width:7px;height:7px;border-radius:50%;margin-right:6px}.hero{position:relative;display:block;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:0;overflow:hidden}.window{position:absolute;top:0;bottom:0;left:0;right:0;background:#29243a;overflow:hidden;border-radius:20px;border:1px solid rgba(255,255,255,.08)}#pixelRoom{position:absolute;top:0;left:0;width:100%;height:100%;display:block;image-rendering:pixelated;image-rendering:crisp-edges}.clock-overlay{position:absolute;top:7%;left:8%;color:#fff8ed;text-shadow:0 2px 8px #19162b;pointer-events:none}.clock{font-size:100px;font-weight:300;letter-spacing:-5px;line-height:1}.date{font-size:19px;margin-top:7px}.player{position:absolute;right:14px;bottom:9%;width:285px;max-width:85%;padding:8px;background:rgba(17,23,34,.96);border:1px solid rgba(255,255,255,.16);border-radius:14px;z-index:5}.player-top{-webkit-justify-content:flex-start;justify-content:flex-start}.player-top>*{margin-right:7px}.player-top>*:last-child{margin-right:0}.play{width:34px;height:34px;-webkit-flex-shrink:0;flex-shrink:0;border:0;border-radius:50%;background:#e5b58a;color:#17202c;font-size:17px;cursor:pointer;padding:0}.track{-webkit-flex:1;flex:1;min-width:0}.track-name{font-size:12px;font-weight:bold;margin:3px 0}.muted,.player-help{font-size:10px;color:#c3c5cd}.player .eyebrow{font-size:9px;letter-spacing:.5px}.provider-link{font-size:10px;color:#e5b58a;white-space:nowrap}.provider-link[hidden]{display:none}.player.expanded{width:350px}body[data-mode=chill] .player.expanded{width:270px}.embed-host{margin-top:7px}.embed-host:empty,.player-help:empty{display:none}.embed-host iframe{display:block;width:100%;border:0;background:#10151d;border-radius:6px}.embed-host.youtube iframe{height:200px;min-width:200px}.embed-host.spotify iframe{height:152px}.player-help{line-height:1.3;margin-top:6px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.window-label{position:absolute;right:12px;bottom:9px;font-size:9px;color:#e4d8de;background:rgba(20,19,27,.8);padding:5px 9px;border-radius:12px}.section-label{height:23px;padding:0 2px;margin-top:6px}.scenes{display:-webkit-flex;display:flex;-webkit-flex-shrink:0;flex-shrink:0;height:61px}.scene{position:relative;display:block;-webkit-flex:1;flex:1;min-width:0;margin:0 8px 0 0;padding:8px 8px 8px 48px;text-align:left;border:1px solid rgba(255,255,255,.12);border-radius:13px;background:rgba(255,255,255,.045);color:#eee;font:inherit;cursor:pointer;-webkit-appearance:none}.scene:last-child{margin-right:0}.scene.active{border-color:#e5b58a;background:rgba(255,255,255,.09)}.scene .symbol{position:absolute;top:50%;left:13px;margin-top:-13px;width:26px;height:26px;color:#e5b58a}.scene .symbol svg{width:26px;height:26px;display:block}.scene strong{display:block;font-size:14px}.scene small{display:block;font-size:11px;color:#b9b6c1;margin-top:4px}.footer{font-size:9px;color:#a9a9b5;margin-top:8px;min-height:12px}.footer a{color:inherit}body[data-mode=gaming] .play,body[data-mode=gaming] .dot{background:#c8a0ff}body[data-mode=gaming] .scene.active{border-color:#c8a0ff}body[data-mode=gaming] .symbol,body[data-mode=gaming] .provider-link{color:#c8a0ff}body[data-mode=sleep] .play,body[data-mode=sleep] .dot{background:#a7b9df}body[data-mode=sleep] .scene.active{border-color:#a7b9df}body[data-mode=sleep] .symbol,body[data-mode=sleep] .provider-link{color:#a7b9df}@media(max-width:700px){main{padding:10px}.clock{font-size:70px}.date{font-size:15px}.scene{padding:6px 4px 6px 34px}.scene .symbol{left:7px;width:20px;height:20px;margin-top:-10px}.scene .symbol svg{width:20px;height:20px}.scene small{font-size:9px}.footer{font-size:8px}}@media(max-height:550px){main{padding:7px 12px}.clock{font-size:65px}.date{font-size:14px}.scenes{height:46px}.scene small{display:none}.player{bottom:6%;right:8px}.footer{margin-top:4px}.section-label{height:18px;margin-top:3px}}@media(orientation:portrait){.clock{font-size:80px}.player{bottom:6%}}.player{width:230px;max-width:80%}.player-help{font-size:10px}.player.expanded{width:280px;max-width:90%}.embed-host.youtube iframe{width:100%;height:200px;min-width:200px}.next{border:1px solid rgba(255,255,255,.2);border-radius:7px;color:#eee;background:transparent;min-width:34px;height:34px;font-size:15px;cursor:pointer;padding:0}.next[hidden]{display:none}.track-name{word-wrap:break-word}.player-help{margin-top:5px}.player-help:empty{margin-top:0}
+.audio-tools{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap; margin-top:5px}.audio-tools button{font:inherit;font-size:10px;color:#e8d8c5;border:1px solid rgba(255,255,255,.2);border-radius:6px;background:rgba(255,255,255,.06);padding:5px 7px;margin:2px;cursor:pointer}.audio-tools button[hidden]{display:none}.player audio{display:block;width:100%;height:32px;margin-top:4px}.player audio[hidden]{display:none}.player-help{word-wrap:break-word}
+</style></head><body data-mode="chill"><main><header><div class="brand">ROOM / OS</div><div class="eyebrow"><span class="dot"></span>AMBIENT CONSOLE</div></header><section class="hero"><div class="window" aria-label="Animated illustrated window"><canvas id="pixelRoom" aria-hidden="true"></canvas><div class="clock-overlay"><div class="clock" id="clock">--:--</div><div class="date" id="date"></div></div><div class="player" id="playerPanel"><div class="player-top"><button type="button" class="play" id="play" aria-label="Play music">▶</button><div class="track"><div class="eyebrow" id="status" role="status">READY TO PLAY</div><div class="track-name" id="station">Your lo-fi video</div><div class="muted" id="stationDesc">YouTube</div></div><button type="button" class="next" id="nextTrack" aria-label="Next track" hidden>▶|</button></div><div class="embed-host" id="embedHost"></div><div class="player-help" id="playerHelp"></div><div class="audio-tools"><button id="testAudio" type="button">Test MP3</button><button id="chimeToggle" type="button" aria-pressed="true">Chime: on</button><button id="fallback" type="button" hidden>Try radio</button></div><audio id="audio" preload="none" controls hidden></audio><span id="audioState" class="sr-only">STANDBY</span></div><div class="window-label" id="windowLabel">LOFI / RAINY WINDOW</div></div></section><div class="section-label"><div class="eyebrow">ROOM SCENES</div><div class="eyebrow">SELECT TO PLAY</div></div><section class="scenes" aria-label="Room scenes"><button class="scene active" data-scene="chill" aria-pressed="true"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M3 13h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4a1 1 0 0 1-1-1zM21 13h-2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a1 1 0 0 0 1-1z"/></svg></span><strong>Lofi</strong><small>Slow down</small></button><button class="scene" data-scene="gaming" aria-pressed="false"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg></span><strong>Vibes</strong><small>Lift the mood</small></button><button class="scene" data-scene="sleep" aria-pressed="false"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20.5 15.5A9 9 0 0 1 8.5 3.5a9 9 0 1 0 12 12Z"/><path d="M17.5 3v6M14.5 6h6M21 9v3M19.5 10.5h3"/></svg></span><strong>R&amp;R</strong><small>Switch off</small></button></section><footer class="footer"><span>ROOM OS · 0.9.3 / Legacy Audio Update</span><span>YouTube · Personal music · <a href="https://somafm.com/" target="_blank" rel="noopener noreferrer">SomaFM</a> · Adjust volume on iPad</span></footer></main><script>function fitRoom() { document.querySelector('main').style.height = window.innerHeight + 'px'; }
+fitRoom();
+window.addEventListener('resize', fitRoom);
+window.addEventListener('orientationchange', function () { setTimeout(fitRoom, 300); });
+var modes = {
+ chill:{window:'LOFI / RAINY WINDOW',station:'Your lo-fi video',genre:'YouTube'},
+ gaming:{window:'VIBES / CITY AFTER DARK',station:'Indie Pop Rocks!',genre:'Indie pop and folk · SomaFM',url:'https://ice5.somafm.com/indiepop-128-mp3'},
+ sleep:{window:'R&R / QUIET NIGHT',station:'Drone Zone',genre:'Deep ambient · SomaFM',url:'https://ice5.somafm.com/dronezone-128-mp3'}
+};
+var $=function(id){return document.getElementById(id);},audio=$('audio');
+var selected='chill',active=false,request=0,timer=null,kind='',playlist=[],queue=[],trackIndex=0,playlistState='loading';
+var chimeEnabled=true, chimeContext=null;try{chimeEnabled=localStorage.getItem('roomChime')!=='off';}catch(e){}
+var buttons=Array.prototype.slice.call(document.querySelectorAll('.scene'));
+function clock(){var d=new Date(),days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],months=['January','February','March','April','May','June','July','August','September','October','November','December'];$('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);$('date').textContent=days[d.getDay()]+' '+d.getDate()+' '+months[d.getMonth()];}
+clock();setInterval(clock,1000);
+function status(text,state,playing,help){$('status').textContent=text;$('audioState').textContent=state;$('play').textContent=playing?'Ⅱ':'▶';$('play').setAttribute('aria-label',playing?'Stop music':'Play music');$('playerHelp').textContent=help||'';}
+function parsePlaylist(text){var items=[],label='',lines=text.replace(/^\uFEFF/,'').split(/\r?\n/);lines.forEach(function(line){line=line.trim();if(/^#EXTINF:/i.test(line)){var comma=line.indexOf(',');label=comma<0?'':line.substring(comma+1).trim();return;}if(!line||line.charAt(0)==='#')return;var a=document.createElement('a');a.href=line;if((a.protocol==='https:'||a.protocol==='http:')&&/\.mp3$/i.test(a.pathname)&&!(location.protocol==='https:'&&a.protocol==='http:')){var title=label||a.pathname.split('/').pop().replace(/\.mp3$/i,'');try{if(!label)title=decodeURIComponent(title);}catch(e){}items.push({url:a.href,title:title});}label='';});return items;}
+function loadPlaylist(){try{var xhr=new XMLHttpRequest();xhr.open('GET','vibes.m3u?refresh='+new Date().getTime(),true);xhr.timeout=10000;xhr.onload=function(){if(xhr.status>=200&&xhr.status<300){playlist=parsePlaylist(xhr.responseText);playlistState='ready';}else{playlist=[];playlistState='unavailable';}if(selected==='gaming'&&!active&&!kind)update('gaming');};xhr.onerror=xhr.ontimeout=function(){playlistState='unavailable';if(selected==='gaming'&&!active&&!kind)update('gaming');};xhr.send();}catch(e){playlistState='unavailable';}}
+function update(mode){selected=mode;var m=modes[mode];document.body.setAttribute('data-mode',mode);$('windowLabel').textContent=m.window;$('station').textContent=mode==='gaming'&&playlist.length?'Your Vibes playlist':m.station;$('stationDesc').textContent=mode==='gaming'&&playlist.length?playlist.length+' MP3 tracks · personal music':m.genre;buttons.forEach(function(b){var chosen=b.getAttribute('data-scene')===mode;if(chosen){b.classList.add('active');}else{b.classList.remove('active');}b.setAttribute('aria-pressed',chosen?'true':'false');});}
+function syncChime(){ $('chimeToggle').textContent=chimeEnabled?'Chime: on':'Chime: off';$('chimeToggle').setAttribute('aria-pressed',chimeEnabled?'true':'false'); }
+function chime(mode){if(!chimeEnabled)return;try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;if(!chimeContext)chimeContext=new C();var ctx=chimeContext;if(ctx.state==='suspended'&&ctx.resume){var p=ctx.resume();if(p&&p.catch)p.catch(function(){});}var notes=mode==='gaming'?[440,660]:mode==='sleep'?[440,329.63]:[392,523.25];var t=ctx.currentTime;for(var i=0;i<notes.length;i++){var o=ctx.createOscillator(),g=ctx.createGain(),n=t+i*0.085;o.type='sine';o.frequency.value=notes[i];g.gain.setValueAtTime(0.0001,n);g.gain.exponentialRampToValueAtTime(0.065,n+0.018);g.gain.exponentialRampToValueAtTime(0.0001,n+0.18);o.connect(g);g.connect(ctx.destination);o.start(n);o.stop(n+0.19);}}catch(e){}}
+function stop(){++request;active=false;kind='';clearTimeout(timer);audio.pause();audio.removeAttribute('src');audio.hidden=true;var host=$('embedHost');while(host.firstChild)host.removeChild(host.firstChild);host.className='embed-host';$('playerPanel').classList.remove('expanded');$('nextTrack').hidden=true;$('fallback').hidden=true;status('READY TO PLAY','STANDBY',false);}
+function fail(token,reason){if(token!==request||!active)return;clearTimeout(timer);active=false;audio.hidden=false;status('PLAYBACK UNAVAILABLE','OFFLINE',false,reason+' Try the native play control or Test MP3.');if(kind==='radio'){$('fallback').textContent='Try AAC radio';$('fallback').hidden=false;}}
+function playAudio(url){var token=++request;clearTimeout(timer);active=true;audio.hidden=true;audio.src=url;status('CONNECTING…','BUFFERING',true);timer=setTimeout(function(){fail(token,'No playback after 20 seconds.');},20000);try{var result=audio.play();if(result&&typeof result.catch==='function'){result.catch(function(e){fail(token,e&&e.name?e.name:'Play request rejected.');});}}catch(e){fail(token,e.name||'Play request failed.');}}
+function playTrack(index){if(!queue.length)return;trackIndex=(index+queue.length)%queue.length;var song=queue[trackIndex];$('station').textContent=song.title;$('stationDesc').textContent='Track '+(trackIndex+1)+' of '+queue.length+' · Personal music';playAudio(song.url);}
+var radioUrls={chill:'https://ice5.somafm.com/groovesalad-128-mp3',gaming:modes.gaming.url,sleep:modes.sleep.url};
+function radio(mode,aac){stop();update(mode);kind='radio';$('station').textContent=mode==='chill'?'Groove Salad':modes[mode].station;$('stationDesc').textContent='SomaFM · '+(aac?'AAC':'MP3')+' radio';playAudio(aac?radioUrls[mode].replace(/-mp3$/,'-aac'):radioUrls[mode]);}
+function start(mode){var changed=mode!==selected;stop();update(mode);if(changed)chime(mode);if(mode==='chill'){active=true;kind='youtube';var frame=document.createElement('iframe');frame.title='YouTube lo-fi video';frame.setAttribute('allow','autoplay; encrypted-media; fullscreen; picture-in-picture');frame.setAttribute('allowfullscreen','');frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');frame.src='https://www.youtube.com/embed/09K79_bD6w0?autoplay=1&playsinline=1&loop=1&playlist=09K79_bD6w0';$('embedHost').className='embed-host youtube';$('playerPanel').classList.add('expanded');$('embedHost').appendChild(frame);status('YOUTUBE PLAYER','PLAYER OPEN',true,'If the video stays black, try radio instead.');$('play').textContent='×';$('fallback').textContent='Try Lofi radio';$('fallback').hidden=false;return;}
+ if(mode==='gaming'&&playlist.length){kind='mp3';queue=playlist.slice();$('nextTrack').hidden=false;playTrack(0);}else{kind='radio';playAudio(modes[mode].url);}}
+buttons.forEach(function(b){b.addEventListener('click',function(){var mode=b.getAttribute('data-scene');if(mode!==selected||!active)start(mode);});});
+$('play').addEventListener('click',function(){if(active){stop();}else{start(selected);}});
+$('nextTrack').addEventListener('click',function(){if(kind==='mp3')playTrack(trackIndex+1);});
+$('chimeToggle').addEventListener('click',function(){chimeEnabled=!chimeEnabled;try{localStorage.setItem('roomChime',chimeEnabled?'on':'off');}catch(e){}syncChime();});syncChime();
+$('fallback').addEventListener('click',function(){radio(selected,kind==='radio');});
+$('testAudio').addEventListener('click',function(){stop();kind='test';$('station').textContent='Room OS audio test';$('stationDesc').textContent='Same-site MP3 · 6 seconds';playAudio('room-os-test.mp3');audio.hidden=false;});
+audio.addEventListener('playing',function(){if(kind&&kind!=='youtube'&&!audio.paused){active=true;clearTimeout(timer);status(kind==='test'?'TEST PLAYING':kind==='mp3'?'NOW PLAYING':'ON AIR','PLAYING',true);$('fallback').hidden=true;}});
+audio.addEventListener('waiting',function(){if(active&&kind!=='youtube'&&!audio.paused){status('BUFFERING…','BUFFERING',true);clearTimeout(timer);var token=request;timer=setTimeout(function(){fail(token,'Audio buffered for 20 seconds.');},20000);}});
+audio.addEventListener('error',function(){if(active&&kind!=='youtube'&&audio.error&&audio.error.code!==1){var messages={2:'Network error (2).',3:'Audio decode error (3).',4:'Source not supported (4).'};fail(request,messages[audio.error.code]||'Media error '+audio.error.code+'.');}});
+audio.addEventListener('ended',function(){if(kind==='mp3'&&active){playTrack(trackIndex+1);}else if(kind==='test'){active=false;clearTimeout(timer);status('TEST FINISHED','STANDBY',false,'Did you hear the six-second melody? Tap a scene to resume music.');}else if(kind==='radio'&&active){stop();status('STREAM ENDED','STANDBY',false,'Tap play to reconnect.');}});
+update('chill');loadPlaylist();
+/* Room OS: original, low-resolution pixel illustration, drawn locally. */
+(function () {
+    var cv = document.getElementById('pixelRoom'), c = cv.getContext('2d');
+    var palettes = {
+        chill: { sky: ['#292841', '#50405e', '#966178', '#e8a18d'], far: '#51435f', mid: '#45405b', near: '#343046', edge: '#655065', wall: '#42313e', trim: '#80585d', wood: '#79505a', woodDark: '#4b3543', lit: ['#f7c38d', '#e6a878', '#ffdfad'], moon: '#f8d5ad', glow: '#ed9c76', rain: '#c9b5d2' },
+        gaming: { sky: ['#171936', '#352653', '#794278', '#bc6ba0'], far: '#493663', mid: '#342c51', near: '#26233f', edge: '#75508a', wall: '#35263e', trim: '#60466e', wood: '#604361', woodDark: '#382b48', lit: ['#eda4f5', '#78d7e2', '#ff9cbd'], moon: '#eed0ff', glow: '#d179e1', rain: '#bbb4ef' },
+        sleep: { sky: ['#10182c', '#1d2840', '#35445e', '#52617a'], far: '#303d56', mid: '#25334b', near: '#1b273c', edge: '#48556c', wall: '#252b3b', trim: '#485063', wood: '#4b4656', woodDark: '#303041', lit: ['#c3b4a4', '#8b9dbb', '#e8c8a0'], moon: '#d9e4f4', glow: '#9baaca', rain: '#a2b3cf' }
+    };
+    var W = 480, H = 270, seed = 119, last = 0, previousMode = "", previousSize = "";
+    var reduce = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+    function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+    function r(x, y, w, h, col) { c.fillStyle = col; c.fillRect(Math.round(x), Math.round(y), Math.ceil(w), Math.ceil(h)); }
+    function poly(points, col) { c.fillStyle = col; c.beginPath(); points.forEach(function (p, i) { return i ? c.lineTo(Math.round(p[0]), Math.round(p[1])) : c.moveTo(Math.round(p[0]), Math.round(p[1])); }); c.closePath(); c.fill(); }
+    function disc(x, y, rad, col) { for (var i = -rad; i <= rad; i++) {
+        var a = Math.floor(Math.sqrt(rad * rad - i * i));
+        r(x - a, y + i, 2 * a + 1, 1, col);
+    } }
+    function alpha(a, fn) { c.save(); c.globalAlpha = a; fn(); c.restore(); }
+    function mix(a, b, t) { var n = [1, 3, 5].map(function (i) { return Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t); }); return 'rgb(' + n.join(',') + ')'; }
+    function glow(x, y, rad, col, strength) { var g = c.createRadialGradient(x, y, 0, x, y, rad); g.addColorStop(0, col); g.addColorStop(1, 'transparent'); c.save(); c.globalAlpha = strength; c.fillStyle = g; c.fillRect(x - rad, y - rad, rad * 2, rad * 2); c.restore(); }
+    function resize() { var b = cv.getBoundingClientRect(); W = Math.max(260, Math.min(420, Math.round(b.width / 3))); H = Math.max(135, Math.min(620, Math.round(W * b.height / Math.max(1, b.width)))); cv.width = W; cv.height = H; c.imageSmoothingEnabled = false; c.webkitImageSmoothingEnabled = false; }
+    window.addEventListener('resize', resize);
+    resize();
+    function cloud(x, y, w, col) { r(x, y + 3, w, 4, col); r(x + 6, y, w - 14, 4, col); r(x + 14, y - 3, w * .43, 4, col); r(x - 7, y + 6, w * .7, 2, col); }
+    function building(x, base, w, h, p, layer, t, idx) { var y = base - h; var shade = layer === 0 ? p.far : layer === 1 ? p.mid : p.near; r(x, y, w, h, shade); r(x + 1, y, w - 2, 2, p.edge); if (idx % 3 === 0) {
+        r(x + 3, y - 4, w - 6, 4, shade);
+        r(x + w - 5, y - 12, 1, 9, p.edge);
+        r(x + w - 6, y - 12, 3, 1, p.lit[0]);
+    } if (idx % 4 === 1) {
+        r(x + 4, y - 5, w * .46, 5, shade);
+        r(x + 5, y - 5, w * .46 - 1, 1, p.edge);
+    } r(x + w - 3, y + 2, 3, h - 2, 'rgba(23,24,39,0.21)'); if (layer === 0)
+        return; var _loop_1 = function (yy) {
+        var _loop_2 = function (xx) {
+            var n = rnd();
+            var on = n > .43;
+            var color = on ? p.lit[Math.floor(rnd() * 3)] : p.edge;
+            var flicker = on && n > .95 ? .58 + .35 * Math.sin(t * .42 + xx + yy) : on ? .84 : .24;
+            alpha(flicker, function () { r(xx, yy, 3, 4, color); if (on)
+                r(xx, yy + 3, 3, 1, p.glow); });
+        };
+        for (var xx = x + 4; xx < x + w - 4; xx += 7) {
+            _loop_2(xx);
+        }
+    }; for (var yy = y + 6; yy < base - 3; yy += 8) {
+        _loop_1(yy);
+    } if (layer === 2 && w > 23) {
+        r(x + 2, base - 12, w - 4, 2, p.edge);
+        r(x + 5, base - 8, w - 10, 8, '#1d2335');
+        alpha(.65, function () { return r(x + 7, base - 6, w - 14, 2, p.lit[1]); });
+    } }
+    function plant(x, y, p) { r(x - 10, y - 15, 20, 4, '#d39779'); poly([[x - 9, y - 11], [x + 9, y - 11], [x + 6, y], [x - 6, y]], '#9f695e'); r(x - 5, y - 10, 2, 9, '#c0836a'); r(x - 1, y - 39, 2, 25, '#778d72'); poly([[x, y - 27], [x - 10, y - 42], [x - 21, y - 45], [x - 18, y - 35], [x - 7, y - 27]], '#6a947c'); poly([[x, y - 24], [x + 8, y - 39], [x + 20, y - 42], [x + 18, y - 32], [x + 7, y - 24]], '#91a17d'); poly([[x, y - 32], [x - 6, y - 48], [x - 2, y - 57], [x + 4, y - 49], [x + 5, y - 37]], '#91ad8c'); poly([[x - 1, y - 18], [x - 15, y - 31], [x - 23, y - 29], [x - 16, y - 21]], '#4e776b'); poly([[x + 1, y - 19], [x + 14, y - 30], [x + 24, y - 27], [x + 16, y - 20]], '#6c997c'); }
+    function draw(ms) {
+        requestAnimationFrame(draw);
+        if (ms - last < 125)
+            return;
+        last = ms;
+        var key = W + "x" + H, mode = document.body.dataset.mode;
+        if (reduce.matches && previousMode === mode && previousSize === key)
+            return;
+        previousMode = mode;
+        previousSize = key;
+        var t = reduce.matches ? 0 : ms / 1000, p = palettes[document.body.dataset.mode] || palettes.chill;
+        var sleepy = document.body.dataset.mode === 'sleep', neon = document.body.dataset.mode === 'gaming';
+        seed = 119;
+        var side = Math.round(W * .065), top = 10, sill = Math.round(H * .83), skyH = sill - top;
+        // Four dithered sky bands, distant clouds and a pixel moon.
+        r(0, 0, W, H, p.wall);
+        c.save();
+        c.beginPath();
+        c.rect(side, top, W - 2 * side, sill - top);
+        c.clip();
+        for (var y = top; y < sill; y++) {
+            var z = (y - top) / skyH * 3, k = Math.min(2, Math.floor(z));
+            r(side, y, W - side * 2, 1, mix(p.sky[k], p.sky[k + 1], z - k));
+        }
+        var _loop_3 = function (i) {
+            var x = side + rnd() * (W - side * 2), y = top + 4 + rnd() * skyH * .52;
+            alpha(.18 + .5 * Math.max(0, Math.sin(t * .5 + i * 3)), function () { return r(x, y, i % 11 === 0 ? 2 : 1, 1, p.moon); });
+        };
+        for (var i = 0; i < 65; i++) {
+            _loop_3(i);
+        }
+        var mx = Math.round(W * .76), my = top + Math.round(skyH * .23);
+        glow(mx, my, 34, p.moon, .19);
+        disc(mx, my, 15, p.moon);
+        alpha(.18, function () { disc(mx - 5, my + 4, 3, p.far); disc(mx + 6, my - 6, 2, p.far); });
+        var _loop_4 = function (i) {
+            var x = ((i * W * .31 + t * (i % 2 ? .6 : 1.1)) % (W + 80)) - 40;
+            alpha(sleepy ? .2 : .32, function () { return cloud(x, top + skyH * (.16 + (i % 3) * .12), 40 + i * 10, p.far); });
+        };
+        for (var i = 0; i < 5; i++) {
+            _loop_4(i);
+        }
+        // Silhouettes: distant hills and layered apartment rooftops.
+        var hills = [[side, sill - 42], [side, sill - 75]];
+        for (var x = side; x <= W - side; x += 12)
+            hills.push([x, sill - 65 - Math.sin(x * .026) * 12 - Math.cos(x * .014) * 13]);
+        hills.push([W - side, sill], [side, sill]);
+        poly(hills, p.far);
+        for (var layer = 0; layer < 3; layer++) {
+            var x = side - 14, idx = 0;
+            var base = sill + 3 - layer * 0;
+            while (x < W - side) {
+                var bw = 18 + Math.floor(rnd() * 21) + (layer === 2 ? 3 : 0), bh = Math.round(skyH * (.12 + layer * .09 + rnd() * .24));
+                building(x, base, bw, bh, p, layer, t, idx++);
+                x += bw + 2 + Math.floor(rnd() * 4);
+            }
+        }
+        // Moving distant train, tiny neon sign and lit streets.
+        var tx = side + ((t * 9) % (W + 70)) - 40, ty = sill - 11;
+        alpha(.75, function () { r(side, ty + 4, W - side * 2, 1, p.edge); for (var j = 0; j < 3; j++) {
+            r(tx + j * 18, ty, 16, 5, p.near);
+            for (var k = 0; k < 3; k++)
+                r(tx + j * 18 + 2 + k * 4, ty + 1, 2, 2, p.lit[0]);
+        } });
+        if (!sleepy) {
+            var sx = Math.round(W * .67), sy = sill - 37;
+            glow(sx, sy, 15, p.lit[1], .2);
+            r(sx, sy, 12, 16, p.edge);
+            r(sx + 2, sy + 2, 8, 12, p.near);
+            for (var a = 0; a < 3; a++)
+                r(sx + 4, sy + 3 + a * 4, 4, 1, p.lit[1]);
+        }
+        // Rain on the glass, each streak moves at a different rate.
+        if (!sleepy) {
+            var _loop_5 = function (i) {
+                var x = side + ((rnd() * (W - side * 2) + W - t * (8 + i % 4)) % (W - side * 2));
+                if (x < side)
+                    x += W - side * 2;
+                var y = top + ((rnd() * skyH + t * (36 + i % 9 * 6)) % skyH);
+                alpha(.13 + i % 4 * .07, function () { for (var k = 0; k < 5 + i % 4; k++)
+                    if (y + k < sill)
+                        r(x - Math.floor(k / 4), y + k, 1, 1, p.rain); });
+            };
+            for (var i = 0; i < 45; i++) {
+                _loop_5(i);
+            }
+        }
+        c.restore();
+        // Wooden frame, pleated curtains and amber fairy lights.
+        r(0, 0, side, H, p.wall);
+        r(W - side, 0, side, H, p.wall);
+        r(side - 3, 0, 3, sill, p.trim);
+        r(W - side, 0, 3, sill, p.trim);
+        r(0, 0, W, top, p.woodDark);
+        r(side, top, W - side * 2, 2, p.trim);
+        r(W * .50 - 2, top, 4, sill - top, p.woodDark);
+        r(W * .50 - 2, top, 1, sill - top, p.trim);
+        r(side, top + skyH * .59, W - side * 2, 3, p.woodDark);
+        r(side, top + skyH * .59, W - side * 2, 1, p.trim);
+        for (var i = 0; i < 5; i++) {
+            var w = side * .24;
+            var xx = i * w;
+            poly([[xx, 0], [xx + w + 1, 0], [xx + w * .5, sill * .72], [xx + w + 3, sill], [xx - 2, sill]], i % 2 ? p.wall : p.woodDark);
+            poly([[W - xx, 0], [W - xx - w - 1, 0], [W - xx - w * .5, sill * .72], [W - xx - w - 3, sill], [W - xx + 2, sill]], i % 2 ? p.wall : p.woodDark);
+        }
+        for (var i = 0; i < 12; i++) {
+            var x = side + 10 + i * (W - 2 * side - 20) / 11, y = top + 3 + Math.sin(i / 11 * Math.PI) * 8;
+            r(x, y - 4, 1, 5, p.trim);
+            glow(x, y, 10, p.glow, sleepy ? .12 : .30);
+            r(x - 1, y, 3, 4, p.lit[0]);
+            r(x, y, 1, 2, p.moon);
+        }
+        // A richly layered sill: books, a mug, a sleeping cat and a houseplant.
+        r(0, sill, W, H - sill, p.woodDark);
+        r(0, sill, W, 7, p.wood);
+        r(0, sill, W, 2, p.trim);
+        r(0, sill + 7, W, 2, '#211c2b');
+        for (var i = 0; i < 15; i++)
+            alpha(.22, function () { return r(rnd() * W, sill + 12 + rnd() * Math.max(1, H - sill - 13), 15 + rnd() * 45, 1, p.trim); });
+        var desk = sill - 1;
+        plant(side + 24, desk, p);
+        var bx = Math.round(W * .29);
+        r(bx - 15, desk - 9, 37, 9, '#a47170');
+        r(bx - 12, desk - 7, 32, 5, '#e5c3a1');
+        r(bx - 17, desk - 11, 40, 2, '#c28b82');
+        r(bx - 9, desk - 17, 30, 6, '#6d8c8c');
+        r(bx - 6, desk - 16, 26, 4, '#d6d0b4');
+        r(bx - 10, desk - 18, 32, 2, '#83a09c');
+        var cx = Math.round(W * .43);
+        r(cx - 12, desk - 2, 26, 2, '#b69180');
+        r(cx - 8, desk - 16, 16, 13, '#c8967a');
+        r(cx - 7, desk - 17, 14, 3, '#e2b89a');
+        r(cx - 5, desk - 16, 10, 1, '#6f4744');
+        r(cx + 8, desk - 13, 5, 8, '#d5a68b');
+        r(cx + 9, desk - 11, 2, 4, p.near);
+        r(cx - 7, desk - 12, 2, 8, '#e4b89a');
+        if (!sleepy) {
+            var _loop_6 = function (i) {
+                var y = desk - 21 - ((t * 7 + i * 7) % 21), x = cx + Math.sin(t * .8 + i) * 3;
+                alpha(.27 * (1 - (desk - 21 - y) / 22), function () { r(x, y, 2, 5, '#f7ddc9'); r(x + 1, y - 3, 2, 3, '#f7ddc9'); });
+            };
+            for (var i = 0; i < 3; i++) {
+                _loop_6(i);
+            }
+        }
+        var cat = Math.round(W * .58);
+        var breath = Math.sin(t * 1.3) > .3 ? 1 : 0;
+        r(cat - 18, desk - 4, 43, 4, '#211d2b');
+        r(cat - 14, desk - 12 - breath, 26, 10 + breath, '#ce987b');
+        r(cat - 10, desk - 14 - breath, 19, 4, '#e0ae89');
+        r(cat + 10, desk - 13, 13, 10, '#dba487');
+        poly([[cat + 10, desk - 11], [cat + 11, desk - 19], [cat + 16, desk - 13]], '#dba487');
+        poly([[cat + 17, desk - 13], [cat + 22, desk - 19], [cat + 23, desk - 10]], '#dba487');
+        r(cat + 14, desk - 8, 3, 1, '#55404c');
+        r(cat + 20, desk - 8, 2, 1, '#55404c');
+        r(cat + 17, desk - 6, 2, 1, '#996e68');
+        r(cat - 21, desk - 6, 13, 4, '#b77d70');
+        r(cat - 23, desk - 9, 4, 5, '#b77d70');
+        r(cat - 8, desk - 10, 3, 4, '#a36d64');
+        r(cat - 1, desk - 12, 3, 4, '#a36d64');
+        // Warm desk-lamp vignette, gentle in night mode.
+        var lx = W - side - 23;
+        glow(lx, desk - 33, 55, p.glow, sleepy ? .10 : .22);
+        r(lx - 1, desk - 34, 3, 32, p.trim);
+        r(lx - 10, desk - 3, 22, 3, p.trim);
+        poly([[lx - 9, desk - 48], [lx + 10, desk - 48], [lx + 17, desk - 33], [lx - 16, desk - 33]], neon ? '#b080c4' : '#d2a17d');
+        r(lx - 15, desk - 34, 31, 2, p.lit[0]);
+        // Small, consistent film-grain pixels to keep the illustration tactile.
+        seed = 111;
+        alpha(.045, function () { for (var i = 0; i < 260; i++)
+            r(rnd() * W, rnd() * H, 1, 1, i % 2 ? '#fff' : '#000'); });
+    }
+    requestAnimationFrame(draw);
+})();
+</script></body></html>
